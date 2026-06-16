@@ -72,39 +72,7 @@ Generates context-aware suggested questions based on document type.
 
 🏗️ System Architecture
 
-User Upload
-     │
-     ▼
-React Frontend
-     │
-     ▼
-FastAPI Backend
-     │
-     ▼
-Document Processing Layer
-     │
- ┌───┴───────────┐
- │               │
- ▼               ▼
-Image         PDF
-Processing    Processing
-                 │
-                 ▼
-        PDF → Image Conversion
-           (PyMuPDF)
-                 │
-                 ▼
-         Vision-Language Model
-           (Gemini Vision)
-                 │
-     ┌───────────┴───────────┐
-     │                       │
-     ▼                       ▼
-Question Answering   Structured Extraction
-     │                       │
-     └───────────┬───────────┘
-                 ▼
-            User Response
+<img width="690" height="549" alt="image" src="https://github.com/user-attachments/assets/5a909e79-7b3f-4a6a-85c1-8fe6741ad567" />
 
 ⸻
 
